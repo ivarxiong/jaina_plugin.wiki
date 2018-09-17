@@ -3,6 +3,7 @@ Welcome to the jaina_plugin
 例如以前的代码为
 
 public class MainActivity extends AppCompatActivity {
+
     TextView textView;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -17,6 +18,7 @@ public class MainActivity extends AppCompatActivity {
 
 @Layout(packageName = "demo.jaina.jaina_compiler", value = "activity_main")
 public class MainActivity extends AppCompatActivity {
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
