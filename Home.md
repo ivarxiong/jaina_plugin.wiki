@@ -3,9 +3,7 @@ Welcome to the jaina_plugin
 例如以前的代码为
 
 public class MainActivity extends AppCompatActivity {
-
     TextView textView;
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -13,14 +11,12 @@ public class MainActivity extends AppCompatActivity {
         textView = (TextView) findViewById(R.id.hello_word);
         textView("hello jaina Proudmoore");
     }
-
 }
 
 而使用的 该插件后 你可以这么写
 
 @Layout(packageName = "demo.jaina.jaina_compiler", value = "activity_main")
 public class MainActivity extends AppCompatActivity {
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -28,7 +24,6 @@ public class MainActivity extends AppCompatActivity {
         BindView.bindView(this, this);
         mHelloWord.setText("hello jaina Proudmoore");
     }
-
 }
 
 少了什么呢 ？
